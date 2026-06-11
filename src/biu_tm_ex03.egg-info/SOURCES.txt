@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/ai_engine.py
+src/auth.py
+src/calendar_api.py
+src/gmail_api.py
+src/main.py
+src/test_connectivity.py
+src/biu_tm_ex03.egg-info/PKG-INFO
+src/biu_tm_ex03.egg-info/SOURCES.txt
+src/biu_tm_ex03.egg-info/dependency_links.txt
+src/biu_tm_ex03.egg-info/requires.txt
+src/biu_tm_ex03.egg-info/top_level.txt

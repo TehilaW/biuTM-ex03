@@ -1,0 +1,14 @@
+[project]
+name = "biu-tm-ex03"
+version = "0.1.0"
+description = "Gmail and Calendar Agent for Assignment 3"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=0.1.0",
+    "google-auth-oauthlib>=1.2.0",
+    "google-auth-httplib2>=0.2.0",
+    "google-api-python-client>=2.120.0",
+    "python-dotenv>=1.0.1",
+    "pydantic>=2.6.0",
+    "streamlit>=1.30.0"
+]
